@@ -1,0 +1,733 @@
+{
+  "store_name": "NT Theme Store",
+  "updated_at": "2026-11-28 22:09",
+  "app_ota": {
+    "version": "1.3.4",
+    "zip_url": "https://github.com/nhuthangl24/NT-Theme/releases/download/v1.3.4/NT_Theme_v1.3.4_StockOS.zip",
+    "size_bytes": 12956336,
+    "sha256": "4941b358b7329737e6431fb8b8a61e9353a98a69cf4656705af9293788bf6a42",
+    "changelog": "- Thêm tính năng Âm thanh Theme (Cài đặt > Âm thanh Theme): Tắt nhạc nền BGM hoặc tắt toàn bộ âm thanh trên mọi theme.\n- Sao lưu nhạc gốc không mất dữ liệu để bật lại bất kỳ lúc nào & tự động áp dụng cho theme mới tải về."
+  },
+  "themes": [
+    {
+      "id": "argentina-campeon",
+      "name": "Argentina Campeon",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "WORLD CUP",
+      "description": "Đội tuyển Argentina vô địch World Cup 3 sao & pháo hoa vàng · Sky Blue & Gold.",
+      "tags": [
+        "1024x768",
+        "TrimUI Brick Pro"
+      ],
+      "size_bytes": 8269659,
+      "sha256": "a970195a83f84ed5551a56e06ceedb51034c6eb7e5df249a64ee0480badc4084",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/argentina-campeon.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/argentina-campeon.zip"
+    },
+    {
+      "id": "messi-goat-10",
+      "name": "Messi GOAT 10",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "FOOTBALL",
+      "description": "Lionel Messi nâng cúp World Cup 2022 · Sky Blue & Gold · Font Kanit chuẩn tiếng Việt.",
+      "tags": [
+        "1024x768",
+        "TrimUI Brick Pro"
+      ],
+      "size_bytes": 8337683,
+      "sha256": "153078beb37c507369dc1d2fe450fd22339199fc612e59068b8942ce19760518",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/messi-goat-10.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/messi-goat-10.zip",
+      "featured": true
+    },
+    {
+      "id": "messi-inter-miami",
+      "name": "Messi Inter Miami",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "VICE PINK",
+      "description": "Lionel Messi Inter Miami CF · Vice Pink & Ice Silver · Thẻ cyber có corner ticks.",
+      "tags": [
+        "1024x768",
+        "TrimUI Brick Pro"
+      ],
+      "size_bytes": 8110277,
+      "sha256": "fa12740e200bcb838c6237dcfcb3b4f96439c7f165571f372ad2807add29b57c",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/messi-inter-miami.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/messi-inter-miami.zip"
+    },
+    {
+      "id": "t1-bard-keria",
+      "name": "T1 Bard Keria",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "ESPORTS",
+      "description": "T1 Worlds 2023 Splash Art (T1 Bard của Keria) · Celestial Gold & Sakura Rose.",
+      "tags": [
+        "1024x768",
+        "TrimUI Brick Pro"
+      ],
+      "size_bytes": 8100190,
+      "sha256": "9979edc9886689f96c34ed325e87bcc51c478278b949985cf00190b4c4c579d7",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/t1-bard-keria.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/t1-bard-keria.zip"
+    },
+    {
+      "id": "t1-dynasty",
+      "name": "T1 Dynasty",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "WORLDS 2024",
+      "description": "T1 Worlds 2024 Championship Splash Art · T1 Crimson & 5 sao vàng · Thẻ cắt góc.",
+      "tags": [
+        "1024x768",
+        "TrimUI Brick Pro"
+      ],
+      "size_bytes": 8215429,
+      "sha256": "47e23f8c4efa41ea5471d890007c2cfcf10e84b314274161c0775c0fba745d1c",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/t1-dynasty.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/t1-dynasty.zip",
+      "featured": true
+    },
+    {
+      "id": "t1-faker",
+      "name": "T1 Faker",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "CRIMSON",
+      "description": "Lee 'Faker' Sang-hyeok pose 'shhh' cùng cúp Worlds · T1 Crimson & Royal Gold.",
+      "tags": [
+        "1024x768",
+        "TrimUI Brick Pro"
+      ],
+      "size_bytes": 7678947,
+      "sha256": "fb4cf6f4d389f8837107f8b1ed4ee395f9b9c0192535a5a0afe40381ec1b2f88",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/t1-faker.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/t1-faker.zip"
+    },
+    {
+      "id": "t1-keria",
+      "name": "T1 Keria",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "NEON CYAN",
+      "description": "Tuyển thủ T1 Keria tại Worlds · Neon Rose & Ice Cyan · Font Saira chuẩn tiếng Việt.",
+      "tags": [
+        "1024x768",
+        "TrimUI Brick Pro"
+      ],
+      "size_bytes": 7554981,
+      "sha256": "549e07859af055ad5abe95abcd8f14d33d3fd515e3e0a04823bc0757b3fb8bb6",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/t1-keria.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/t1-keria.zip"
+    },
+    {
+      "id": "viet-nam-pride",
+      "name": "Viet Nam Pride",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "VIET NAM",
+      "description": "Cờ Đỏ Sao Vàng nền vân đá · Crimson & Golden Star · Font BeVietnamPro.",
+      "tags": [
+        "1024x768",
+        "TrimUI Brick Pro"
+      ],
+      "size_bytes": 8548924,
+      "sha256": "d5f3eded2375e7e14eb095302c2530adb722609e10280f798269243670e14a03",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/viet-nam-pride.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/viet-nam-pride.zip",
+      "featured": true
+    },
+    {
+      "id": "nt-cyber-neon",
+      "name": "NT Cyber Neon",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "CYBERPUNK",
+      "description": "Giao diện Cyberpunk tối giản với ánh sáng Cyan #00D4FF & Neon Lime #A6E22E chuẩn 1024x768 cho TrimUI Brick Pro.",
+      "tags": [
+        "Cyberpunk",
+        "Neon Cyan",
+        "1024x768",
+        "Brick Pro"
+      ],
+      "size_bytes": 8326188,
+      "sha256": "4e09d5afa796937757bdb46863d54bdb4dafd9a18c554cac73d3a993e5ebbcc5",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/nt-cyber-neon.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/nt-cyber-neon.zip",
+      "featured": true
+    },
+    {
+      "id": "dragon-ball-ultra",
+      "name": "Dragon Ball Ultra",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "ANIME",
+      "description": "Giao diện Bản Năng Vô Cực hào quang Bạc-Xanh & bộ icon Ngọc Rồng 4 Sao, Máy dò Radar.",
+      "tags": [
+        "Anime",
+        "Dragon Ball",
+        "Ultra Instinct",
+        "1024x768"
+      ],
+      "size_bytes": 5470492,
+      "sha256": "e1793d7e0294692c4f12bb8a570fc2868916de69a7fd91324bad730f51bd1204",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/dragon-ball-ultra.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/dragon-ball-ultra.zip",
+      "featured": true
+    },
+    {
+      "id": "one-piece-gear-5",
+      "name": "One Piece Gear 5",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "ANIME",
+      "description": "Chủ đề Thần Mặt Trời Nika mây trắng sét vàng trên biển đêm & icon Mũ Rơm, Trái Ác Quỷ.",
+      "tags": [
+        "Anime",
+        "One Piece",
+        "Gear 5",
+        "1024x768"
+      ],
+      "size_bytes": 5983758,
+      "sha256": "908f91b8a6c0afa5c3ed9372a01bdcf290a61162d038a3f2744339b79a31d9e6",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/one-piece-gear-5.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/one-piece-gear-5.zip",
+      "featured": true
+    },
+    {
+      "id": "naruto-kurama",
+      "name": "Naruto Kurama",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "ANIME",
+      "description": "Hỏa khí Cửu Vĩ cam-vàng rực rỡ & bộ icon Làng Lá, Sharingan, Cuộn Nhẫn Thuật, Shuriken.",
+      "tags": [
+        "Anime",
+        "Naruto",
+        "Kurama",
+        "1024x768"
+      ],
+      "size_bytes": 4936078,
+      "sha256": "72b4d4aeee6e16e65ce5b64cdd847eaa17287b98c7693b7334ebc5bffdb06af5",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/naruto-kurama.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/naruto-kurama.zip",
+      "featured": true
+    },
+    {
+      "id": "demon-slayer-tanjiro",
+      "name": "Demon Slayer Tanjiro",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "ANIME",
+      "description": "Sóng Ukiyo-e ngọc lục bảo & lá phong đỏ kết hợp icon Kiếm Nhật Tsuba, Bông Tai Hanafuda.",
+      "tags": [
+        "Anime",
+        "Demon Slayer",
+        "Kimetsu",
+        "1024x768"
+      ],
+      "size_bytes": 6121670,
+      "sha256": "7264df7efa83bba2ab7196f9a5906f536ff3b812e030e865f89db82c663df4ad",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/demon-slayer-tanjiro.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/demon-slayer-tanjiro.zip",
+      "featured": true
+    },
+    {
+      "id": "jujutsu-kaisen-gojo",
+      "name": "Jujutsu Kaisen Gojo",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "ANIME",
+      "description": "Lãnh địa Vô Lượng Không Xứ tím-xanh cực nét với icon Lục Nhãn, Tử Hư Không, Chú Ấn.",
+      "tags": [
+        "Anime",
+        "Jujutsu Kaisen",
+        "Gojo",
+        "1024x768"
+      ],
+      "size_bytes": 4954971,
+      "sha256": "7860d2594a77d27dc637c07abaf1e000b656b4718dcb27b2b4adcc5e51b52ae4",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/jujutsu-kaisen-gojo.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/jujutsu-kaisen-gojo.zip",
+      "featured": true
+    },
+    {
+      "id": "super-mario-retro",
+      "name": "Super Mario Retro",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "RETRO",
+      "description": "Vương quốc Nấm màn đêm cổ điển với bộ icon Ngôi Sao Vàng, Nấm Tăng Lực, Khối Dấu Hỏi [?].",
+      "tags": [
+        "Retro",
+        "Nintendo",
+        "Mario",
+        "1024x768"
+      ],
+      "size_bytes": 5284300,
+      "sha256": "a414938b2b7ebbc18fa614960f0bd7d8dc80768875ea9c63fed184419f33b100",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/super-mario-retro.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/super-mario-retro.zip",
+      "featured": true
+    },
+    {
+      "id": "zelda-hyrule-crest",
+      "name": "Zelda Hyrule Crest",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "RPG",
+      "description": "Rừng đêm Hyrule & mạch cổ ngữ Sheikah cùng icon Triforce, Kiếm Thánh, Khiên Hylian.",
+      "tags": [
+        "RPG",
+        "Zelda",
+        "Hyrule",
+        "1024x768"
+      ],
+      "size_bytes": 5313163,
+      "sha256": "9d55985ee77ffbba4ea4292d84fcbb91a968d674f25df35e7b3f3a8b6323e461",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/zelda-hyrule-crest.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/zelda-hyrule-crest.zip",
+      "featured": true
+    },
+    {
+      "id": "pokemon-pikachu-volt",
+      "name": "Pokemon Pikachu Volt",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "GAME",
+      "description": "Tia sét vàng điện năng cao tương phản mạnh với icon Pokéball, Tia Chớp, Pokédex.",
+      "tags": [
+        "Game",
+        "Pokemon",
+        "Pikachu",
+        "1024x768"
+      ],
+      "size_bytes": 5290564,
+      "sha256": "1e8ec434868b7659daaf7f134f28068cda393ee20af98c98191d588f29f07278",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/pokemon-pikachu-volt.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/pokemon-pikachu-volt.zip",
+      "featured": true
+    },
+    {
+      "id": "playstation-classic",
+      "name": "PlayStation Classic",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "CONSOLE",
+      "description": "Vân carbon-titanium đậm chất máy console với icon 4 nút △ ○ ✕ □ và Thẻ Nhớ huyền thoại.",
+      "tags": [
+        "Console",
+        "PlayStation",
+        "Classic",
+        "1024x768"
+      ],
+      "size_bytes": 5443922,
+      "sha256": "6f55e0f81fc3a19dbf34b88cf77474137edf78cd680d0624373edc24f0f56cb4",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/playstation-classic.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/playstation-classic.zip",
+      "featured": true
+    },
+    {
+      "id": "game-boy-dmg",
+      "name": "Game Boy DMG",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "RETRO",
+      "description": "Màn hình LCD xanh olive 4 sắc hoài cổ 1989 & bộ icon Pixel Art D-Pad, Băng Game.",
+      "tags": [
+        "Retro",
+        "Game Boy",
+        "Pixel",
+        "1024x768"
+      ],
+      "size_bytes": 3262174,
+      "sha256": "9e73909d74ad0a387451288f0fb7356227998db869c5a0d683029295dc5f6f17",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/game-boy-dmg.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/game-boy-dmg.zip",
+      "featured": true
+    },
+    {
+      "id": "gta-vice-sunset",
+      "name": "GTA Vice Sunset",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "SYNTHWAVE",
+      "description": "Hoàng hôn Miami Synthwave tím-hồng neon & bộ icon Cây Dừa, Kính Râm, Băng Cassette.",
+      "tags": [
+        "Synthwave",
+        "GTA",
+        "Miami",
+        "1024x768"
+      ],
+      "size_bytes": 4797866,
+      "sha256": "4b07a4d83d14c194ba8470ba09ff24a4fea7fa9690508261c2d7bbfb5b66a541",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/gta-vice-sunset.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/gta-vice-sunset.zip",
+      "featured": true
+    },
+    {
+      "id": "elden-ring-erdtree",
+      "name": "Elden Ring Erdtree",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "RPG",
+      "description": "Không gian vàng huyền bí Cây Erdtree cùng bộ icon Nhẫn Elden, Ánh sáng Grace & Khiên.",
+      "tags": [
+        "RPG",
+        "Elden Ring",
+        "Fantasy",
+        "1024x768"
+      ],
+      "size_bytes": 4287075,
+      "sha256": "c5163f22dcc810c1161ef783b736b8d14b462a4feccc584e51d6cb00be0c3888",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/elden-ring-erdtree.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/elden-ring-erdtree.zip",
+      "featured": true
+    },
+    {
+      "id": "hollow-knight-void",
+      "name": "Hollow Knight Void",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "INDIE",
+      "description": "Hầm ngục xanh thẫm Hallownest sắc nét cùng icon Mặt Nạ Hiệp Sĩ & Kiếm Pure Nail.",
+      "tags": [
+        "Indie",
+        "Hollow Knight",
+        "Dark",
+        "1024x768"
+      ],
+      "size_bytes": 4129634,
+      "sha256": "5f3e49e2dc525260b9c33cac4a44dc7d48c7b8882dcc82ae1935dac245968e07",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/hollow-knight-void.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/hollow-knight-void.zip",
+      "featured": true
+    },
+    {
+      "id": "god-of-war-ragnarok",
+      "name": "God of War Ragnarok",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "ACTION",
+      "description": "Cực quang Bắc Âu thật trên bầu trời đêm & bộ icon Ký hiệu Omega Ω, Rìu Leviathan.",
+      "tags": [
+        "Action",
+        "Nordic",
+        "God of War",
+        "1024x768"
+      ],
+      "size_bytes": 4440946,
+      "sha256": "ae594c315b24fe6f5089640e972c9ebce7c106077e7268b92636c74530b6e3da",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/god-of-war-ragnarok.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/god-of-war-ragnarok.zip",
+      "featured": true
+    },
+    {
+      "id": "spider-man-venom",
+      "name": "Spider-Man Venom",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "HERO",
+      "description": "Tông Đỏ-Đen Symbiote sắc lạnh với icon Nhện Symbiote & Mạng Nhện vector sắc nét.",
+      "tags": [
+        "Hero",
+        "Spider-Man",
+        "Venom",
+        "1024x768"
+      ],
+      "size_bytes": 4508559,
+      "sha256": "79b91d93b15c249b70477c4ed120012efba79cb751dc7a8afa785ea344af61e2",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/spider-man-venom.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/spider-man-venom.zip",
+      "featured": true
+    },
+    {
+      "id": "batman-gotham-night",
+      "name": "Batman Gotham Night",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "HERO",
+      "description": "Bầu trời đêm thành phố Gotham rực ánh vàng trên nền tối & bộ icon Dơi Gotham sắc nét.",
+      "tags": [
+        "Hero",
+        "Batman",
+        "Noir",
+        "1024x768"
+      ],
+      "size_bytes": 5676256,
+      "sha256": "d3d3184df99b7295a38e6aaa5ac5bd6c572b7d447a6f4ad33d5ba5d904cac8bd",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/batman-gotham-night.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/batman-gotham-night.zip",
+      "featured": true
+    },
+    {
+      "id": "jdm-midnight-drift",
+      "name": "JDM Midnight Drift",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "RACING",
+      "description": "Cao tốc đêm Tokyo Wangan thật với ánh đèn đường rực sáng & đồng hồ RPM, Cần số 6 cấp.",
+      "tags": [
+        "Racing",
+        "JDM",
+        "Tokyo",
+        "1024x768"
+      ],
+      "size_bytes": 5374088,
+      "sha256": "aa4d29b69d23046d07de850f3d125575f197ef6e1ecf778ed40a6667b800246d",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/jdm-midnight-drift.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/jdm-midnight-drift.zip",
+      "featured": true
+    },
+    {
+      "id": "deep-space-nebula",
+      "name": "Deep Space Nebula",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "SCI-FI",
+      "description": "Ảnh tinh vân Carina chụp bởi kính thiên văn NASA Webb kèm bộ icon Sao Thổ & Tên Lửa.",
+      "tags": [
+        "Space",
+        "NASA",
+        "Nebula",
+        "1024x768"
+      ],
+      "size_bytes": 5927263,
+      "sha256": "5b23bda7a9ffd28fd7e77df33b77b6e5c7c9dbf93b3674da09d9a9e4ef3d5aae",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/deep-space-nebula.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/deep-space-nebula.zip",
+      "featured": true
+    },
+    {
+      "id": "ronaldo-cr7-legacy",
+      "name": "Ronaldo CR7 Legacy",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "FOOTBALL",
+      "description": "Huyền thoại Cristiano Ronaldo số 7 & huy hiệu Giày Vàng, Vương Miện, Quả Bóng Vàng.",
+      "tags": [
+        "Football",
+        "Ronaldo",
+        "CR7",
+        "1024x768"
+      ],
+      "size_bytes": 4914112,
+      "sha256": "2c4461127734c5b57412e862febf614eeba0608549046de8e15dcba28c04ac2c",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/ronaldo-cr7-legacy.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/ronaldo-cr7-legacy.zip",
+      "featured": true
+    },
+    {
+      "id": "manchester-united",
+      "name": "Manchester United",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "FOOTBALL",
+      "description": "Nhà hát của những giấc mơ Old Trafford rực đỏ kèm Đinh Ba Quỷ Đỏ & Khiên chiến thắng.",
+      "tags": [
+        "Football",
+        "MU",
+        "Old Trafford",
+        "1024x768"
+      ],
+      "size_bytes": 5261824,
+      "sha256": "0cc5e2c1bba928a79e5a018dd098ed72ea4d8006e2efd3b89409f4269fc22032",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/manchester-united.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/manchester-united.zip",
+      "featured": true
+    },
+    {
+      "id": "fc-barcelona",
+      "name": "FC Barcelona",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "FOOTBALL",
+      "description": "Sắc xanh-đỏ Blaugrana sân Camp Nou cùng Cúp Vô Địch, Khiên Catalan & Sơ đồ Tiki-Taka.",
+      "tags": [
+        "Football",
+        "Barca",
+        "Camp Nou",
+        "1024x768"
+      ],
+      "size_bytes": 5942451,
+      "sha256": "e46ba2df7a07cd5b3e6ced6dd8e635172d9be13256b683c6fd6d43d3969282ae",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/fc-barcelona.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/fc-barcelona.zip",
+      "featured": true
+    },
+    {
+      "id": "real-madrid-kings",
+      "name": "Real Madrid Kings",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "FOOTBALL",
+      "description": "Hoàng gia Santiago Bernabéu trắng-vàng danh giá cùng Vương Miện Hoàng Gia & Cúp C1.",
+      "tags": [
+        "Football",
+        "Real Madrid",
+        "Champions",
+        "1024x768"
+      ],
+      "size_bytes": 6015355,
+      "sha256": "367203138617b2ecb17173b13b0a5e691defafaf883d56105f1e5fbdb2113bce",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/real-madrid-kings.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/real-madrid-kings.zip",
+      "featured": true
+    },
+    {
+      "id": "liverpool-anfield",
+      "name": "Liverpool Anfield",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "FOOTBALL",
+      "description": "Cổng Shankly Anfield rực đỏ & bộ icon Đôi Cánh Liverbird, Khiên Lửa, Quả Bóng.",
+      "tags": [
+        "Football",
+        "Liverpool",
+        "Anfield",
+        "1024x768"
+      ],
+      "size_bytes": 6018168,
+      "sha256": "09641b7c8521cd8a94dae30b60b6fd682e42d3b7854c4461acd3b0054b4404bb",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/liverpool-anfield.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/liverpool-anfield.zip",
+      "featured": true
+    },
+    {
+      "id": "brazil-selecao",
+      "name": "Brazil Selecao",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "FOOTBALL",
+      "description": "Vũ điệu Samba Vàng-Xanh huyền thoại với 5 Ngôi Sao Vô Địch & Cúp Thế Giới.",
+      "tags": [
+        "Football",
+        "Brazil",
+        "World Cup",
+        "1024x768"
+      ],
+      "size_bytes": 6220405,
+      "sha256": "b2e8e4306c7761c8d3f67c3992d8e2c64bfaba664203e9b0edafc77618cb2181",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/brazil-selecao.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/brazil-selecao.zip",
+      "featured": true
+    },
+    {
+      "id": "lo-fi-vinyl-chill",
+      "name": "Lo-Fi Vinyl Chill",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "MUSIC",
+      "description": "Đĩa than ấm áp & băng Cassette hoài niệm kèm bộ icon Vinyl, Tai Nghe Studio, Equalizer.",
+      "tags": [
+        "Music",
+        "Lo-Fi",
+        "Vinyl",
+        "1024x768"
+      ],
+      "size_bytes": 4747455,
+      "sha256": "115be82a0ab797864aa8700bdcb89482bcc7c4141623fa1dca6cbc07b1a30f09",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/lo-fi-vinyl-chill.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/lo-fi-vinyl-chill.zip",
+      "featured": true
+    },
+    {
+      "id": "edm-club-neon",
+      "name": "EDM Club Neon",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "MUSIC",
+      "description": "Sân khấu đại nhạc hội ánh sáng laser neon xanh-tím kèm bàn DJ Turntable & Loa trầm.",
+      "tags": [
+        "Music",
+        "EDM",
+        "Concert",
+        "1024x768"
+      ],
+      "size_bytes": 4150788,
+      "sha256": "584a9275003b555473b1d81f9babaf01c5dc068f18bf083465c05773d3d88ebe",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/edm-club-neon.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/edm-club-neon.zip",
+      "featured": true
+    },
+    {
+      "id": "rock-electric-stage",
+      "name": "Rock Electric Stage",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "MUSIC",
+      "description": "Ánh đèn sân khấu Rock bùng nổ cùng bộ icon Đàn Guitar Điện, Phím Gảy Sét & Micro.",
+      "tags": [
+        "Music",
+        "Rock",
+        "Guitar",
+        "1024x768"
+      ],
+      "size_bytes": 5100571,
+      "sha256": "c42aa737a76b0f3e01bc04cba433fb11922898f0f7059103a3d8f177fd1584f8",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/rock-electric-stage.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/rock-electric-stage.zip",
+      "featured": true
+    },
+    {
+      "id": "piano-nocturne",
+      "name": "Piano Nocturne",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "MUSIC",
+      "description": "Đại dương cầm cổ điển trong khán phòng hòa nhạc sang trọng cùng icon Piano & Máy đếm nhịp.",
+      "tags": [
+        "Music",
+        "Piano",
+        "Classic",
+        "1024x768"
+      ],
+      "size_bytes": 5739344,
+      "sha256": "b4be9c3fd0d6ada2a55b0d1e5a1cf19e0cb5ef0f41d4dfcb9d0574c2a38e1862",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/piano-nocturne.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/piano-nocturne.zip",
+      "featured": true
+    },
+    {
+      "id": "sakura-kyoto-night",
+      "name": "Sakura Kyoto Night",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "JAPAN",
+      "description": "Phố cổ Kyoto lung linh đèn lồng về đêm kèm bộ icon Cổng Torii, Hoa Anh Đào, Quạt Xếp.",
+      "tags": [
+        "Japan",
+        "Kyoto",
+        "Sakura",
+        "1024x768"
+      ],
+      "size_bytes": 4438026,
+      "sha256": "84f3a09eea653b6904d3e211f1bf9277668e15cc17b880dfcce4413d71e8de2f",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/sakura-kyoto-night.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/sakura-kyoto-night.zip",
+      "featured": true
+    },
+    {
+      "id": "valorant-neon-ops",
+      "name": "Valorant Neon Ops",
+      "author": "NT Custom",
+      "version": "1.0.0",
+      "tag": "ESPORTS",
+      "description": "Phong cách FPS chiến thuật Valorant với tia laser sân khấu, Tâm ngắm, Lõi Spike & Dao.",
+      "tags": [
+        "Esports",
+        "FPS",
+        "Valorant",
+        "1024x768"
+      ],
+      "size_bytes": 5649837,
+      "sha256": "4c9922cdbede5a441eb541208b9eed3cf46b9839400888063ab7cb9ad0c5fbdc",
+      "preview_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/previews/valorant-neon-ops.png",
+      "zip_url": "https://raw.githubusercontent.com/nhuthangl24/NT-Theme/store-data/zips/valorant-neon-ops.zip",
+      "featured": true
+    }
+  ]
+}
