@@ -1,0 +1,7 @@
+{
+  "version": "1.3.4",
+  "zip_url": "https://github.com/nhuthangl24/NT-Theme/releases/download/v1.3.4/NT_Theme_v1.3.4_StockOS.zip",
+  "size_bytes": 13773252,
+  "sha256": "a4f8263b6c8e40c618bf624186da984be50fa73f01ca313f1a4db36e4543e033",
+  "changelog": "- Thêm tính năng Âm thanh Theme (Cài đặt > Âm thanh Theme): Tắt nhạc nền BGM hoặc tắt toàn bộ âm thanh trên mọi theme.\n- Sao lưu nhạc gốc không mất dữ liệu để bật lại bất kỳ lúc nào & tự động áp dụng cho theme mới tải về.\n- Bổ sung 12 theme thiết kế sáng tạo đa phong cách: Manga, Matcha, Mac 1984, Bauhaus, Nothing, Aero, Y2K Chrome, CRT Pip, Ukiyo-e, Blueprint CAD, Boho Sun, Vaporwave 88 (tổng 51 theme)."
+}
